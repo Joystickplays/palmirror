@@ -314,6 +314,15 @@ export default function Home() {
                 }));
             }
             const { userName, userPersonality, ...rest } = parsedData
+            // Don't carry over domain memories/attributes from a previous save
+            // when creating a new character — they belong to the original domain.
+            if (rest.plmex?.domain) {
+                rest.plmex.domain = {
+                    ...rest.plmex.domain,
+                    memories: [],
+                    attributes: [],
+                };
+            }
             // some weird edge cases
             if (!rest.plmex.dynamicStatuses) {
                 rest.plmex.dynamicStatuses = []
