@@ -254,6 +254,19 @@ And a few tools if you want more control:
 | **World Summaries** *(experiment)* | Squash a long history into a short recap the AI can keep in mind. |
 | **Chat compression** | Older messages get shortened to their key moments, so long stories still fit. |
 
+**Flashcards** are small facts you want the character to keep in mind. Every few messages, PalMirror might slip one back into the story. You can also pull one in yourself when you rewrite a reply. Here, Wren's eyes drift to the flour jar where she hides her ginger biscuits, but she doesn't trust Ash enough to share them yet.
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src=".github/readme/flashcards-create.gif" alt="Opening the Domain guide, then Flashcards. Adding one that says Wren hides ginger biscuits in the flour jar, and setting it to come up every 4 messages with a 65% chance." width="280"></td>
+    <td align="center" width="50%"><img src=".github/readme/flashcards-recall.gif" alt="Swiping right on Wren's reply, ticking the ginger biscuits flashcard and tapping Rewrite now. In the new reply her eyes drift to the flour jar and she quickly looks away." width="280"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Write a flashcard</b><br><sub>pick how often it comes up, and how likely</sub></td>
+    <td align="center"><b>Or call it in yourself</b><br><sub>swipe right on a reply and tick it</sub></td>
+  </tr>
+</table>
+
 <a id="worlds"></a>
 <img src=".github/readme/sec-worlds.svg" alt="Worlds: a whole cast, one story. A narrator, many characters, objects you can use, endless chapters." width="100%">
 
