@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useCallback, useEffect, useState } from "react"
+import React, { useCallback, useEffect, useRef, useState } from "react"
 import { Drawer, DrawerContent } from "@/components/ui/drawer";
 import { Input } from "@/components/ui/input"
 import { useSidebarStore } from "@/context/zustandStore/Sidebar"
@@ -10,6 +10,7 @@ import { Loader, Search, SearchIcon } from "lucide-react"
 import CharacterCatalog from "@/components/homescreen/CharacterCatalog";
 import CharacterCardDrawer from "@/components/homescreen/CharacterCardDrawer";
 import SearchArea from "@/components/homescreen/SearchArea";
+import DiscoverHero from "@/components/homescreen/DiscoverHero";
 
 
 
@@ -26,6 +27,7 @@ export default function DiscoverPage() {
     const [TACtags, setTACtags] = useState<string[]>([])
 
 
+    const searchInputRef = useRef<HTMLInputElement>(null);
     const [searchQuery, setSearchQuery] = useState("");
     const [searchLoading, setSearchLoading] = useState(false);
 
@@ -109,7 +111,7 @@ export default function DiscoverPage() {
             className="flex min-h-screen p-6 px-0 gap-4 font-sans!">
 
             <div className="top-0 left-0 flex fixed justify-end mr-4 p-8 w-full z-10 pointer-events-none">
-                <SearchArea setCharacterCardChar={setCharCardData} setCharacterCardOpen={setCharCardOpen}></SearchArea>
+                <SearchArea setCharacterCardChar={setCharCardData} setCharacterCardOpen={setCharCardOpen} inputRef={searchInputRef}></SearchArea>
             </div>
 
 
@@ -133,6 +135,13 @@ export default function DiscoverPage() {
                         </div>
                     </div>
                 </div> */}
+                <DiscoverHero
+                    characters={[...mustTryCharacters, ...popularCharacters, ...TACCharacters]}
+                    featured={TACCharacters}
+                    onPick={handleCharacterClick}
+                    onSearch={() => searchInputRef.current?.focus()}
+                />
+
                 <div className="flex flex-col gap-2 w-full">
                     <p className="text-lg font-bold ml-6">Must-trys</p>
 

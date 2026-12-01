@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 520" width="1280" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="exc" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#ffb3c1"/><stop offset=".35" stop-color="#f0d1f9"/><stop offset=".7" stop-color="#b3e0f5"/><stop offset="1" stop-color="#d3f8e2"/>
+</linearGradient>
+<linearGradient id="exc2" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ff8ca1"/><stop offset=".33" stop-color="#ffb3c6"/><stop offset=".66" stop-color="#8cc1e6"/><stop offset="1" stop-color="#9e8ce6"/>
+</linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity=".5"/></filter>
+<clipPath id="frame"><rect width="1280" height="520" rx="24"/></clipPath></defs>
+<style>
+.a1{animation:d1 14s ease-in-out infinite alternate}
+.a2{animation:d2 18s ease-in-out infinite alternate}
+.a3{animation:d3 16s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(160px,60px)}}
+@keyframes d2{to{transform:translate(-200px,-50px)}}
+@keyframes d3{to{transform:translate(-140px,90px)}}
+.s0{animation:glow 4s 0.0s infinite}.s1{animation:glow 4s 0.6s infinite}.s2{animation:glow 4s 1.2s infinite}.s3{animation:glow 4s 1.7999999999999998s infinite}@keyframes glow{0%,100%{opacity:.75}15%{opacity:1}}</style>
+<g clip-path="url(#frame)">
+<rect width="1280" height="520" fill="#0c0a09"/>
+<g filter="url(#blur)" opacity="0.3">
+  <circle class="a1" cx="230.39999999999998" cy="104.0" r="286.0" fill="#ff8ca1"/>
+  <circle class="a2" cx="704.0" cy="546.0" r="312.0" fill="#8cc1e6"/>
+  <circle class="a3" cx="1152.0" cy="52.0" r="260.0" fill="#9e8ce6"/>
+</g><rect width="1280" height="520" fill="#0c0a09" opacity=".5"/><text x="640.0" y="52" fill="url(#exc)" font-size="26" font-weight="800" text-anchor="middle">Bring characters from anywhere</text><g class="s s0"><rect x="90" y="90" width="360" height="76" rx="18" fill="#171412" stroke="#fff" stroke-opacity=".1"/>
+<circle cx="130" cy="128" r="16" fill="url(#exc2)" opacity=".9"/>
+<text x="160" y="124" fill="#fafaf9" font-size="20" font-weight="800">Discover</text>
+<text x="160" y="148" fill="#a8a29e" font-size="14">browse &amp; search thousands</text></g>
+<path id="p0" d="M 450 128 C 560 128, 560 260, 660 260" fill="none" stroke="#3f3a36" stroke-width="2" stroke-dasharray="3 9"/>
+<circle r="6" fill="#ffb3c6"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite"><mpath xlink:href="#p0"/></animateMotion></circle><g class="s s1"><rect x="90" y="190" width="360" height="76" rx="18" fill="#171412" stroke="#fff" stroke-opacity=".1"/>
+<circle cx="130" cy="228" r="16" fill="url(#exc2)" opacity=".9"/>
+<text x="160" y="224" fill="#fafaf9" font-size="20" font-weight="800">chub.ai / JannyAI</text>
+<text x="160" y="248" fill="#a8a29e" font-size="14">paste a character link</text></g>
+<path id="p1" d="M 450 228 C 560 228, 560 260, 660 260" fill="none" stroke="#3f3a36" stroke-width="2" stroke-dasharray="3 9"/>
+<circle r="6" fill="#ffb3c6"><animateMotion dur="2.4s" begin="0.6s" repeatCount="indefinite"><mpath xlink:href="#p1"/></animateMotion></circle><g class="s s2"><rect x="90" y="290" width="360" height="76" rx="18" fill="#171412" stroke="#fff" stroke-opacity=".1"/>
+<circle cx="130" cy="328" r="16" fill="url(#exc2)" opacity=".9"/>
+<text x="160" y="324" fill="#fafaf9" font-size="20" font-weight="800">Tavern .card.png</text>
+<text x="160" y="348" fill="#a8a29e" font-size="14">drag in a character card</text></g>
+<path id="p2" d="M 450 328 C 560 328, 560 260, 660 260" fill="none" stroke="#3f3a36" stroke-width="2" stroke-dasharray="3 9"/>
+<circle r="6" fill="#ffb3c6"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath xlink:href="#p2"/></animateMotion></circle><g class="s s3"><rect x="90" y="390" width="360" height="76" rx="18" fill="#171412" stroke="#fff" stroke-opacity=".1"/>
+<circle cx="130" cy="428" r="16" fill="url(#exc2)" opacity=".9"/>
+<text x="160" y="424" fill="#fafaf9" font-size="20" font-weight="800">.plmc file</text>
+<text x="160" y="448" fill="#a8a29e" font-size="14">PalMirror's own format</text></g>
+<path id="p3" d="M 450 428 C 560 428, 560 260, 660 260" fill="none" stroke="#3f3a36" stroke-width="2" stroke-dasharray="3 9"/>
+<circle r="6" fill="#ffb3c6"><animateMotion dur="2.4s" begin="1.7999999999999998s" repeatCount="indefinite"><mpath xlink:href="#p3"/></animateMotion></circle><g filter="url(#soft)"><rect x="660" y="180" width="160" height="160" rx="36" fill="#171412" stroke="url(#exc2)" stroke-width="2"/></g>
+<image x="700" y="220" width="80" height="80" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAARGVYSWZNTQAqAAAACAABh2kABAAAAAEAAAAaAAAAAAADoAEAAwAAAAEAAQAAoAIABAAAAAEAAACgoAMABAAAAAEAAACgAAAAAKfsGYkAAA6WSURBVHgB7Z3pT1RZGsahqGJTdlRcQEWxWxHEPSIu2DGt45ppM5OMZOL+xaU/+8UP/gl+dDIZYzQziYkT4uhEifu+NS6gcaBRQFRaRASkin2el1A0lFjcW8u9dT3PTW5qO/csv/epc+455z3nhoXxIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESIAESMJtAuL8ZuHXrVvLYsWPzOjs7e/yNy4jrJZ/v3793ffjwwdne3u5MTEx0zp071/Xq1auOgoICJ/LQZUQ++tOI2L9/vx35iPj8+bO9ra3NER0dbR81apQjKioqoru722/7GFUW8Hxz6tSpDr3p2fVe4Bl+9OjRszMzMy/29FhCf2G9vb1hM2bM6MZrl81m6wwPD++y2+2dKSkpzoaGhvqYmJia+vr6Koig8u3bt9WNjY2vDh8+XH3lyhWXZ9m1fs7Ozo6cN29eYlJSUkJEREQSrktGOokQWALSHuVwOOx4bwNDG/IVgXzZkC+b1vjNDId8huMP5KqrqzuKfDTozYvfAgTQHuQhDK960zYtPIwumZUzyp0J1DxhODPweeHUqVP7vk5NTQ2DMJxnzpz5FTXUXYC+CtD38/PzqxDgq//2+fPnO3JyclLi4+MnIs7JSG8iNJWI04HTDaoXcQycws/NUP4kYCq/WeJAmXpQRp/y67cALUHIx0wCbBjOGNRQs6WmRzQ7x48f72xpaalsbm4+h2b7X0uXLn3kjn779u3pqOVyIiMjM2GQJJwicGlGpcbthaikmRixqZA/tCoHBajT0hCjCDIHgswZM2bMz01NTTfRZP+3uLi44927d/FouqOlJoPeRGgD95MqiUoPUgpQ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"/>
+<path id="out" d="M 820 260 H 900" fill="none" stroke="#3f3a36" stroke-width="2" stroke-dasharray="3 9"/>
+<circle r="6" fill="#b3e0f5"><animateMotion dur="1.2s" repeatCount="indefinite"><mpath xlink:href="#out"/></animateMotion></circle>
+<g filter="url(#soft)"><rect x="900" y="150" width="290" height="220" rx="24" fill="#171412" stroke="#fff" stroke-opacity=".1"/></g>
+<text x="930" y="196" fill="#fafaf9" font-size="20" font-weight="800">Ready to chat</text>
+<rect x="930" y="216" width="230" height="40" rx="14" fill="#1c1917"/><text x="946" y="242" fill="#d6d3d1" font-size="14" font-style="italic">*waves from across the room*</text>
+<rect x="990" y="266" width="170" height="40" rx="14" fill="#27272a"/><text x="1146" y="292" fill="#fafaf9" font-size="14" text-anchor="end">hey, it's me again</text>
+<rect x="930" y="318" width="230" height="34" rx="12" fill="#fafaf9"/><text x="1045" y="340" fill="#0c0a09" font-size="14" font-weight="800" text-anchor="middle">Start chat →</text>
+<text x="640.0" y="490" fill="#78716c" font-size="15" text-anchor="middle">Already have favorites somewhere else? If you have their card, file or link, they can come with you.</text>
+</g>
+<rect x=".5" y=".5" width="1279" height="519" rx="24" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</svg>

@@ -60,17 +60,21 @@ CharacterButton.displayName = "CharacterButton"
 
 function SearchArea({
     setCharacterCardChar,
-    setCharacterCardOpen
+    setCharacterCardOpen,
+    inputRef
 }: {
     setCharacterCardChar: (char: SearchResultItem) => void,
-    setCharacterCardOpen: (open: boolean) => void
+    setCharacterCardOpen: (open: boolean) => void,
+    /** Lets the page focus the search bar from elsewhere */
+    inputRef?: React.RefObject<HTMLInputElement>
 }) {
     const [searchBarFocused, setSearchBarFocused] = useState(false);
     const [searchQuery, setSearchQuery] = useState("");
     const [searchLoading, setSearchLoading] = useState(false);
     const [searchResults, setSearchResults] = useState<SearchResultItem[]>([]);
 
-    const searchInput = useRef<HTMLInputElement>(null);
+    const ownRef = useRef<HTMLInputElement>(null);
+    const searchInput = inputRef ?? ownRef;
 
     useEffect(() => {
         if (searchQuery.trim().length === 0) {
